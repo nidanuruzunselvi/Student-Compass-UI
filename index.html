@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentCompas-Home</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"  integrity="sha384
+sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header text-white">
+    <div class="container">
+        <div class="row align-items-center" >
+            <div class="col-md-6">
+                <h2>StudentCompas</h2>
+            </div>
+             <div class="col-md-6 text-end" >
+                    
+                <a href="index.html" class="upper-menu active">Home</a>
+                <a href="notes.html" class="upper-menu">Notes & Exams</a>
+                <a href="instructors.html" class="upper-menu">Instructor Reviews</a>
+                <a href="chat.html" class="upper-menu">Chat</a>
+            </div>
+
+        </div>
+    </div>
+</header>
+
+<section class="upper-part">
+    <div class="content">
+        <h1>Welcome to StudentCompas</h1>
+        <p class="info">Your ultimate guide to acing your courses and connecting with fellow students.</p>
+    </div>
+
+
+    <div class="search-box">
+        <input type="text" id="searchInput" class="search-input" placeholder="Search notes, exams (e.g. Algorithms)...">
+        <button type="button" id="searchBtn" class="search-btn">Search</button>
+    </div>
+
+
+    <div id="searchResults" class="search-results"></div>
+
+    <div class="features">
+        <h2>Main Features</h2>
+        <div class="feature-area">
+            <div class="feature-box">
+                <h4>Notes & Exams</h4>
+                <p>Students can view course notes and summaries.</p>
+                <a href="notes.html" class="btn btn-primary">Notes</a>
+            </div>
+            <div class="feature-box">
+                <h4>Reviews</h4>
+                <p>Students can respectful instructor opinions.</p>
+                <a href="instructors.html" class="btn btn-primary">Reviews</a>
+            </div>
+            <div class="feature-box">
+                <h4>Chat</h4>
+                <p>Students can communicate in a simple chatbox.</p>
+                <a href="chat.html" class="btn btn-primary">Chat</a>
+            </div>
+            <div style="clear: both;"></div>
+        </div>
+    </div>
+</section>
+
+<div class="lower-part">
+    <p>© 2026 StudentCompas | User Interface Design and Testing Project</p>
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
